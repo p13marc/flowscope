@@ -6,7 +6,9 @@ all-features = true
 
 [advisories]
 version = 2
-ignore = []
+ignore = [
+    "RUSTSEC-2026-0543", # chrono unmaintained; no fixed version. Optional `chrono` feature (Timestamp interop) only
+]
 
 [licenses]
 version = 2
